@@ -1,0 +1,12 @@
+<h1>Anime Mirror</h1>
+
+<p>Track anime you have watched and anime you plan to watch.</p>
+
+<% @animes.each do |anime| %>
+  <div>
+    <h2><%= anime.title %></h2>
+    <p>Status: <%= anime.status %></p>
+    <p>Genre: <%= anime.genre %></p>
+    <p>Rating: <%= anime.rating %></p>
+  </div>
+<% end %>
